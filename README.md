@@ -1,16 +1,16 @@
-## Hi there 👋
+# Sebastian Tschöpel
 
-<!--
-**Tschoepel/Tschoepel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Softwareentwickler aus München, 14 Jahre Web- und Backend-Entwicklung.
+Seit 2025 Geschäftsführer der zeroXfeed UG.
 
-Here are some ideas to get you started:
+**Schwerpunkte**
+- Backend: PHP/Laravel, Python, C#/.NET, früher viel Java
+- Frontend: Vue.js, Alpine.js, Astro, Tailwind
+- Betrieb: Docker, CI/CD, Linux, Monitoring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Aktuell**
+- Master Informatik, LMU München – Thesis zur Sicherheit von KI-Coding-Assistenten
+- [`ref-proxy`](https://github.com/Tschoepel/ref-proxy): Studienproxy zwischen Cline
+  und llama.cpp, drei Untersuchungsbedingungen in einer Codebase
+
+**Kontakt** · [tschoepel.de](https://www.tschoepel.de)
