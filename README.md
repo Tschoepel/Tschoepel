@@ -1,16 +1,19 @@
 # Sebastian Tschöpel
 
-Softwareentwickler aus München, 14 Jahre Web- und Backend-Entwicklung.
-Seit 2025 Geschäftsführer der zeroXfeed UG.
+Softwareentwickler aus München, seit 14 Jahren in der Web- und Backend-Entwicklung. Mit
+[0xFEED](https://0xfeed.com) baue und betreue ich Software und Websites für Startups und KMU.
 
-**Schwerpunkte**
-- Backend: PHP/Laravel, Python, C#/.NET, früher viel Java
-- Frontend: Vue.js, Alpine.js, Astro, Tailwind
-- Betrieb: Docker, CI/CD, Linux, Monitoring
+## Womit ich arbeite
 
-**Aktuell**
-- Master Informatik, LMU München – Thesis zur Sicherheit von KI-Coding-Assistenten
-- [`ref-proxy`](https://github.com/Tschoepel/ref-proxy): Studienproxy zwischen Cline
-  und llama.cpp, drei Untersuchungsbedingungen in einer Codebase
+- PHP/Laravel, Python, C#/.NET, früher viel Java
+- Vue.js, Alpine.js, Astro, Tailwind
+- Docker, CI/CD, Linux, Monitoring
 
-**Kontakt** · [tschoepel.de](https://www.tschoepel.de)
+## Woran ich arbeite
+
+- Masterarbeit an der LMU München zur Sicherheit von KI-Coding-Assistenten. Dafür entstand
+  [`ref-proxy`](https://github.com/Tschoepel/ref-proxy), ein Proxy zwischen Cline und llama.cpp.
+- [Rechnify](https://rechnify.com), Rechnungssoftware mit ZUGFeRD. Noch nicht gestartet, die
+  Warteliste ist offen.
+
+Kontakt: [tschoepel.de](https://www.tschoepel.de), [0xfeed.com](https://0xfeed.com), [Bluesky](https://bsky.app/profile/0xfeed.com)
